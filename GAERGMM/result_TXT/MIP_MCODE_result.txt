@@ -1,0 +1,61 @@
+YDR145W	 YBR198C	 YBR081C	 YDR392W	 YPL254W	 YOL148C	 YLR055C	 YMR236W	 YHR099W	 YGR252W	 YGL112C	 YDR448W	 YDR176W	 YDR167W																																																		
+YMR109W	 YOR269W	 YKR068C	 YLR102C	 YGL173C	 YDR488C	 YER146W	 YER112W	 YPL017C	 YCR009C	 YPR135W	 YDR378C	 YBL007C	 YPR141C	 YCR077C	 YBL026W	 YLR200W	 YNL273W	 YDR108W	 YLR085C	 YEL003W	 YJL020C	 YLR103C	 YFL037W	 YLL049W	 YLR337C	 YGR188C	 YDR149C	 YKR054C	 YOR058C	 YER007W	 YER155C	 YOR026W	 YKL048C	 YBR231C	 YDR150W	 YJR053W	 YOL149W	 YOR249C	 YNL153C	 YNL172W	 YLR127C	 YKL022C	 YNL147W	 YHR166C	 YER016W	 YGL240W	 YJL013C	 YFR036W	 YDR118W	 YDL008W	 YOR115C	 YLR438C-A	 YBL084C	 YMR218C	 YDR424C	 YGR166W	 YDR472W	 YML077W	 YDR407C	 YDR246W	 YJR022W	 YBR254C	 YJL124C
+YPL174C	 YGL086W	 YPL269W	 YPL155C	 YMR294W	 YOR265W	 YPR046W	 YMR055C	 YML124C	 YLR381W	 YMR138W	 YOL012C	 YJR135C	 YPL018W	 YPL241C	 YBR107C	 YCL016C	 YDR318W	 YPL008W	 YEL061C	 YDR254W	 YOR349W	 YCL029C	 YMR048W	 YMR078C	 YHR191C	 YJL030W	 YHR129C																																				
+YPR107C	 YNL317W	 YLR277C	 YLR115W	 YKR002W	 YJR093C	 YDR301W	 YAL043C																																																								
+YOR174W	 YGL025C	 YOL135C	 YIL021W	 YDL005C	 YBR193C																																																										
+YKR072C	 YJL098W	 YKR028W	 YDL047W	 YFR040W																																																											
+YOL021C	 YGR195W	 YHR069C	 YDL111C	 YCR035C																																																											
+YGL163C	 YDR276C	 YKL113C	 YER095W	 YIL034C	 YJR043C	 YJR075W	 YAL011W	 YFR019W	 YDR388W	 YDR076W	 YER173W	 YHR012W	 YEL031W	 YCL061C	 YGR078C	 YML032C	 YOR216C	 YMR312W	 YDR360W	 YPL253C	 YLR210W	 YOR266W	 YLR234W	 YDL155W	 YMR299C	 YOR264W	 YML094W	 YCR086W	 YLR212C	 YDR310C	 YJL092W	 YER177W	 YIL084C	 YBR103W	 YNL322C	 YHR111W																											
+YDL102W	 YJL095W	 YNL250W	 YBL061C	 YHR107C	 YLR314C	 YHR030C	 YGR229C	 YOR368W	 YLR288C	 YJR076C	 YBR200W	 YDR507C	 YDL029W	 YCR002C	 YDR245W	 YNL298W	 YDR052C	 YPL194W																																													
+YML071C	 YOL018C	 YOR127W	 YLR418C	 YHL031C	 YOR132W	 YDR126W	 YOR070C	 YOR069W	 YKL007W	 YNL051W	 YPL051W	 YKL118W	 YGL005C	 YOR089C	 YLR039C	 YAL002W	 YDR309C	 YDR129C																																													
+YNL121C	 YNL070W	 YMR203W	 YNL131W	 YGR082W																																																											
+YMR322C	 YFL059W	 YNL333W	 YMR095C	 YMR096W																																																											
+YDR244W	 YLR191W	 YGL153W	 YDR142C	 YNL214W																																																											
+YOL090W	 YNL082W	 YDR097C	 YMR167W	 YCR092C																																																											
+YMR231W	 YLR396C	 YLR148W	 YPL045W																																																												
+YPL227C	 YMR149W	 YGL022W	 YEL002C																																																												
+YIL038C	 YER068W	 YCR093W	 YPR072W																																																												
+YKL058W	 YGR274C	 YER148W	 YOR194C																																																												
+YDL217C	 YBR091C	 YOR297C	 YHR005C-A																																																												
+YAR008W	 YPL083C	 YMR059W	 YLR105C																																																												
+YKL196C	 YDR468C	 YDR425W	 YGL198W	 YLR026C	 YGL161C	 YBL050W	 YPL095C	 YMR197C	 YGR172C	 YKL006C-A																																																					
+YGL233W	 YLR166C	 YBR102C	 YFL005W	 YDR166C																																																											
+YOR008C	 YMR307W	 YLR371W	 YLR332W																																																												
+YLR340W	 YLR287C	 YDL130W	 YDR382W																																																												
+YMR022W	 YDR177W	 YDR059C	 YBR082C																																																												
+YPL105C	 YKL012W	 YLR116W	 YKL074C																																																												
+YDR369C	 YNL088W	 YGL027C	 YOR061W	 YOR144C	 YER018C	 YDL006W	 YBR023C	 YJL168C	 YIL035C	 YNL271C	 YGR140W	 YGL019W	 YNL079C	 YNL294C	 YMR224C	 YDR363W	 YDR334W	 YLR087C	 YIL144W	 YDL033C	 YLR342W	 YBR094W	 YOR326W	 YMR117C	 YHR031C	 YOR039W																																					
+YGR040W	 YNR053C	 YLR319C	 YOL139C	 YGR162W	 YGL049C	 YLL021W	 YDL043C	 YPL049C	 YDL239C	 YKR059W	 YLR313C	 YJL203W	 YHR084W	 YDL030W	 YBR237W	 YDR480W	 YDL159W																																														
+YKR037C	 YHR060W	 YGL061C	 YNL084C	 YLR447C	 YDR016C	 YMR261C	 YML100W	 YBR036C	 YHR158C	 YKL203C	 YBR126C	 YOR321W	 YGR238C	 YJR143C	 YDL095W	 YAL023C	 YBL105C	 YDR201W	 YDR074W	 YGR113W	 YHR186C	 YJL058C	 YGL200C	 YNL192W	 YKL190W	 YPL180W	 YJR066W	 YPL057C	 YLL043W	 YGR020C	 YMR272C	 YER093C	 YPR159W																														
+YNL030W	 YIL126W	 YNL031C																																																													
+YJL041W	 YGL172W	 YFR002W																																																													
+YOR075W	 YDR498C	 YGL145W																																																													
+YER107C	 YDL207W	 YKL068W																																																													
+YEL032W	 YLR274W	 YBR202W																																																													
+YGL237C	 YKL109W	 YBL021C																																																													
+YJL173C	 YNL312W	 YAR007C																																																													
+YDR080W	 YLR262C	 YDL077C																																																													
+YNL151C	 YNR003C	 YPR190C																																																													
+YNL099C	 YNL032W	 YNL056W																																																													
+YMR302C	 YLR059C	 YPR024W																																																													
+YKL139W	 YML112W	 YJL006C																																																													
+YIL062C	 YJR065C	 YKL013C																																																													
+YGR060W	 YER044C	 YLR100W																																																													
+YDL014W	 YOR310C	 YLR197W																																																													
+YML058W	 YER070W	 YDR499W																																																													
+YMR106C	 YDL220C	 YMR284W																																																													
+YKR084C	 YDL229W	 YNL209W																																																													
+YDL188C	 YPR040W	 YMR028W																																																													
+YLR242C	 YNR019W	 YCR048W																																																													
+YNL261W	 YPR019W	 YBR060C																																																													
+YBR037C	 YLL009C	 YBR024W																																																													
+YIL105C	 YNL047C	 YMR068W																																																													
+YMR308C	 YDL246C	 YJR159W																																																													
+YNL236W	 YDR328C	 YOR290C	 YFL009W	 YDR054C	 YOL051W																																																										
+YOR158W	 YPL124W	 YGL229C	 YHR089C	 YOR062C	 YMR047C	 YHR072W-A	 YOL069W	 YDL208W	 YGR119C	 YKL061W	 YLR090W	 YBL045C	 YDL116W	 YOL131W	 YML043C	 YJL025W	 YBL014C	 YMR298W	 YGL170C	 YBR027C	 YLR182W	 YLR353W	 YNL086W	 YKL008C	 YHL003C																																						
+YHL002W	 YHR016C	 YGR268C	 YPR171W																																																												
+YMR004W	 YBR164C	 YBR234C	 YER083C	 YKR001C	 YHR142W	 YOR035C																																																									
+YAL013W	 YMR263W	 YKR029C	 YER139C																																																												
+YPR191W	 YPR054W	 YFL010C	 YML064C																																																												
+YJL151C	 YLR315W	 YDL226C	 YDR422C	 YLR376C	 YHR114W	 YOR164C	 YIL045W	 YHL006C	 YDL153C	 YMR077C	 YDR383C	 YPL002C	 YJL110C	 YJL152W	 YLR417W	 YJR102C	 YDR078C	 YOR281C	 YDL100C	 YKR034W	 YNL021W	 YLR258W	 YPR105C	 YFR015C	 YIL132C	 YJL137C																																					
+YNL113W	 YPL070W	 YDR394W	 YOR259C	 YHL018W	 YOR117W	 YPR010C	 YPR110C																																																								
